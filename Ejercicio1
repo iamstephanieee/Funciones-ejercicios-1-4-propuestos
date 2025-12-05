@@ -1,0 +1,6 @@
+lenguaje="hola"
+texto="Los caracteres de la cadena son:"
+
+print(texto)
+for e in lenguaje:
+  print(e)
