@@ -1,0 +1,11 @@
+una= input("Introduce la primera palabra: ")
+dos= input("Introduce la segunda palabra: ")
+
+if una == dos:
+    print("Resultado: Exactamente iguales")
+
+elif una.lower() == dos.lower():
+    print("Resultado: Iguales")
+
+else:
+    print("Resultado: Diferentes")
