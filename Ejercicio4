@@ -1,1 +1,17 @@
-nom= input()
+nom= input("Dame tus nombres y apellidos: ")
+print(nom.title())
+edad= int(input("Dame tu edad: "))
+print(edad,)
+telef= input("Dame tu teléfono(9 digitos): ")
+print(telef,)
+nick= input("Dame tu nickname: ")
+
+if len(telef) != 9 or not telef.isdigit(): 
+    print("Telefono no valido")
+    exit()
+
+else:
+    print("Nombre:", nom.title())
+    print("Edad:", edad)
+    print("Teléfono:", telef)
+    print("Nickname:", nick)
