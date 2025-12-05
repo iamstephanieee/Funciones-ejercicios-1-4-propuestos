@@ -1,0 +1,9 @@
+frase= input("Introduce una frase:")
+
+print("Las palabras de la frase son:")
+palabras= frase.split()
+for p in palabras:
+  print(p)
+
+
+print("El texto tiene", len(palabras), "palabras.")
