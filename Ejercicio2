@@ -5,5 +5,4 @@ palabras= frase.split()
 for p in palabras:
   print(p)
 
-
 print("El texto tiene", len(palabras), "palabras.")
